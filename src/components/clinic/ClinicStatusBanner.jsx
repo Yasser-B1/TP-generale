@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import React, { Component} from 'react';
 
 class ClinicStatusBanner extends Component {
   constructor(props) {
@@ -7,9 +7,10 @@ class ClinicStatusBanner extends Component {
   }
 
   handleAddEmergency = () => {
-    // TODO (Dev B) : Incrémenter emergencyCount via this.setState((prev) => ...)
+    this.setState((prev) => ({
+      emergencyCount: prev.emergencyCount + 1,
+    }));
   };
-
   render() {
     return (
       <section className="tm-status-banner">
