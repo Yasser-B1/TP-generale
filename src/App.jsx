@@ -5,8 +5,7 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-
-    <>   
+  <>
     <section class="tm-kpi-grid">
       <article class="tm-kpi-card"><span>Médecins Actifs</span><strong>6</strong></article>
       <article class="tm-kpi-card"><span>Disponibles</span><strong class="text-teal">4</strong></article>
