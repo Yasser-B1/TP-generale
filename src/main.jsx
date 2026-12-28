@@ -12,8 +12,8 @@ import ImageDocteur from './assets/logo-tmedicare.svg'
 const testDoctor = {
   id: '1',
   avatar: ImageDocteur,
-  name: 'Dr. Salma Benali',
-  specialty: 'Cardiologie',
+  name: 'Dr. Ayoub Ouziane',
+  specialty: 'Tp',
   room: 'Box 1',
   fee: 350,
 };
