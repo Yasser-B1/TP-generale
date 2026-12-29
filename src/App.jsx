@@ -4,23 +4,23 @@ import WaitingRoomDice from './components/clinic/WaitingRoomDice.jsx'
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
 import ClinicStatusBanner from './components/clinic/ClinicStatusBanner.jsx'
-import DoctorCard from './components/doctors/DoctorCard.jsx'
+import DoctorList from './components/doctors/DoctorList.jsx'
 
-import ImageDocteur from './assets/logo-tmedicare.svg'
+import logoTmedicare from './assets/logo-tmedicare.svg'
 
 const initialDoctors = [
   {
     id: '1',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Ayoub Ouzian',
-    specialty: 'Tp',
+    specialty: 'Cardiologie',
     room: 'Box 1',
     fee: 350,
     isAvailable: true,
   },
   {
     id: '2',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Sarah Bennani',
     specialty: 'Cardiologie',
     room: 'Box 2',
@@ -29,7 +29,7 @@ const initialDoctors = [
   },
   {
     id: '3',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Mehdi Tazi',
     specialty: 'Pédiatrie',
     room: 'Box 3',
@@ -38,7 +38,7 @@ const initialDoctors = [
   },
   {
     id: '4',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Leila Amrani',
     specialty: 'Dermatologie',
     room: 'Box 4',
@@ -47,7 +47,7 @@ const initialDoctors = [
   },
   {
     id: '5',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Karim Benchekroun',
     specialty: 'Ophtalmologie',
     room: 'Box 5',
@@ -56,9 +56,9 @@ const initialDoctors = [
   },
   {
     id: '6',
-    avatar: ImageDocteur,
+    avatar: logoTmedicare,
     name: 'Dr. Nadia Fassi',
-    specialty: 'Généraliste',
+    specialty: 'Médecine Générale',
     room: 'Box 6',
     fee: 250,
     isAvailable: false,
@@ -104,20 +104,7 @@ function App() {
           <article className="tm-kpi-card"><span>RDV du Jour</span><strong className="text-blue">11</strong></article>
         </section>
 
-        <section className="tm-panel tm-panel-accent" style={{ marginBottom: '1.25rem' }}>
-          <div className="tm-panel-header">
-            <h2>Médecins Disponibles</h2>
-          </div>
-          <div className="tm-doctors-grid">
-            {doctors.map(doctor => (
-              <DoctorCard
-                key={doctor.id}
-                doctor={doctor}
-                onToggleAvailability={handleToggleAvailability}
-              />
-            ))}
-          </div>
-        </section>
+        <DoctorList doctors={doctors} onToggleAvailability={handleToggleAvailability} />
 
         <WaitingRoomDice />
       </main>
