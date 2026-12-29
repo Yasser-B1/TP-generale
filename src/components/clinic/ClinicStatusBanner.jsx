@@ -1,4 +1,4 @@
-import React, { Component} from 'react';
+import { Component } from 'react';
 
 class ClinicStatusBanner extends Component {
   constructor(props) {
@@ -11,13 +11,22 @@ class ClinicStatusBanner extends Component {
       emergencyCount: prev.emergencyCount + 1,
     }));
   };
+
   render() {
     return (
       <section className="tm-status-banner">
-        <div><strong>Statut Clinique :</strong> Accueil Ouvert • Urgences 24h/7j • Tanger</div>
+        <div>
+          <strong>Statut Clinique :</strong> Accueil Ouvert • Urgences 24h/7j • Tanger
+        </div>
         <div className="tm-emergency-box">
-          <span className="tm-badge-danger">Cas Urgents : {this.state.emergencyCount}</span>
-          <button className="tm-btn-primary tm-btn-sm" onClick={this.handleAddEmergency}>
+          <span className="tm-badge-danger">
+            Cas Urgents : {this.state.emergencyCount}
+          </span>
+          <button
+            type="button"
+            className="tm-btn-primary tm-btn-sm"
+            onClick={this.handleAddEmergency}
+          >
             +1 Urgence
           </button>
         </div>
@@ -25,4 +34,5 @@ class ClinicStatusBanner extends Component {
     );
   }
 }
+
 export default ClinicStatusBanner;
