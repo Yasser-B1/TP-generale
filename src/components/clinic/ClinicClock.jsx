@@ -15,8 +15,9 @@ render() {
 
   return (
     <div className="tm-clock">
-      <strong>{formattedTime}</strong>
-      <span>{shiftLabel}</span>
+      <strong>{formattedTime}</strong> 
+      <a> </a>
+      <button>{shiftLabel}</button>
     </div>
   );
 }

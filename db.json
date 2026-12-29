@@ -1,0 +1,60 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Salma Benali",
+      "specialty": "Cardiologie",
+      "room": "Box 1",
+      "fee": 350,
+      "isAvailable": true,
+      "isEmergencyLead": true
+    },
+    {
+      "id": "2",
+      "name": "Dr. Youssef El Amrani",
+      "specialty": "Pédiatrie",
+      "room": "Box 2",
+      "fee": 300,
+      "isAvailable": true,
+      "isEmergencyLead": false
+    },
+    {
+      "id": "3",
+      "name": "Dr. Nadia Tazi",
+      "specialty": "Dermatologie",
+      "room": "Box 3",
+      "fee": 350,
+      "isAvailable": false,
+      "isEmergencyLead": false
+    },
+    {
+      "id": "4",
+      "name": "Dr. Karim Idrissi",
+      "specialty": "Médecine Générale",
+      "room": "Box 4",
+      "fee": 250,
+      "isAvailable": true,
+      "isEmergencyLead": false
+    },
+    {
+      "id": "5",
+      "name": "Dr. Sofia Alaoui",
+      "specialty": "Cardiologie",
+      "room": "Box 5",
+      "fee": 400,
+      "isAvailable": true,
+      "isEmergencyLead": false
+    },
+    {
+      "id": "6",
+      "name": "Dr. Mehdi Chraibi",
+      "specialty": "Pédiatrie",
+      "room": "Box 6",
+      "fee": 300,
+      "isAvailable": false,
+      "isEmergencyLead": true
+    }
+  ],
+  "appointments": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

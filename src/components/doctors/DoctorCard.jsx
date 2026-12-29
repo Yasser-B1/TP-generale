@@ -11,9 +11,19 @@ function DoctorCard({ doctor, onToggleAvailability }) {
           <h3>{doctor.name}</h3>
           <p>{doctor.specialty} • {doctor.room || 'Non assigné'}</p>
           <span className="tm-fee">{doctor.fee} DH</span>
+          <p style={{ fontSize: '0.85rem', marginTop: '4px' }}>
+            Statut: <span style={{ color: doctor.isAvailable ? 'teal' : 'gray' }}>
+              {doctor.isAvailable ? 'Disponible' : 'Occupé/Absent'}
+            </span>
+          </p>
         </div>
       </div>
-      <button className="tm-btn-outline">Basculer disponibilité</button>
+      <button 
+        className="tm-btn-outline" 
+        onClick={() => onToggleAvailability(doctor.id)}
+      >
+        Basculer disponibilité
+      </button>
     </article>
   );
 }
