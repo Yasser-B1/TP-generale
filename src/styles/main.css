@@ -23,6 +23,7 @@ body {
 }
 
 /* Mode Garde de Nuit (activé via classe sur .tm-app) */
+/* Mode Garde de Nuit (activé via classe sur .tm-app) */
 .tm-app.night-shift {
   --tm-bg: #0F172A;
   --tm-surface: #1E293B;
@@ -30,6 +31,17 @@ body {
   --tm-muted: #94A3B8;
   --tm-border: #334155;
   --tm-teal-soft: #134E4A;
+}
+.night-shift .tm-navbar {
+  background: #090D16;
+  border-bottom-color: #14B8A6;
+}
+.night-shift .tm-footer {
+  background: #090D16;
+}
+.night-shift .tm-doctor-card {
+  background: #1E293B;
+  border-color: #334155;
 }
 
 /* ZONE 1 : Navbar */
